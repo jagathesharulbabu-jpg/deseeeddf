@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Redirecting...</title>
+    <script>
+        (function () {
+            const ua = navigator.userAgent;
+
+            // Detect Microsoft Edge on desktop, Android, iOS, and legacy Edge.
+            const isEdge = /(?:Edg|EdgA|EdgiOS|Edge)\//i.test(ua);
+
+            if (isEdge) {
+                window.location.replace("./edge/");
+            } else {
+                window.location.replace("./windows/");
+            }
+        })();
+    </script>
+</head>
+<body>
+    <p>Loading website...</p>
+</body>
